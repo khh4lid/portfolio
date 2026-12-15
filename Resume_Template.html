@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'; connect-src 'none'">
+<title>تخصيص الريزيوم | Khaled Waleed Ba Tais</title>
+<style>
+*{box-sizing:border-box}
+:root{--navy:#102e47;--teal:#05665f;--line:#d6e1e1;--sub:#47616b;--fog:#f0f5f4;font-family:Tahoma,Arial,sans-serif;color:var(--navy);background:var(--fog)}
+body{margin:0}
+button,select,input,textarea{font-family:inherit;font-size:14px;color:inherit}
+button,select{cursor:pointer}
+button,input,textarea,select{border-radius:8px;border:1px solid #bdcdce;background:white;padding:10px 12px}
+button{font-weight:600}
+button:hover{background:#e6f3f0;border-color:#5eaca1}
+button:disabled{opacity:.4;cursor:default}
+button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #62c0ac;outline-offset:2px}
+header{position:sticky;top:0;z-index:5;background:var(--navy);color:white}
+.bar{margin:auto;max-width:1410px;display:flex;align-items:center;gap:14px;padding:15px 28px}
+.brand{background:#ade9d6;color:var(--navy);font:700 21px Georgia;display:grid;place-items:center;width:42px;height:42px;border-radius:10px}
+h1{font-size:19px;margin:0}header small{font:13px Arial;color:#b7d3da;display:block;margin-top:5px;direction:ltr;text-align:right}
+.actions{margin-inline-start:auto;display:flex;gap:10px}
+.actions button{background:#afead6;color:#073f3e;padding:10px 18px;border:1px solid #afead6}
+.actions .ghost{background:transparent;color:white;border-color:#89afbb}
+.actions button:hover{color:var(--navy);background:#fff}
+main{max-width:1410px;margin:auto;display:grid;grid-template-columns:minmax(340px,430px) minmax(0,1fr);gap:28px;padding:23px 28px 50px;align-items:start}
+.side{display:flex;flex-direction:column;gap:14px}
+.card{background:white;padding:20px;border-radius:13px;border:1px solid var(--line)}
+h2{font-size:16px;margin:0 0 14px}
+.card p,details p, .help{color:var(--sub);line-height:1.65;font-size:13px;margin:8px 0}
+label{display:block;font-size:13px;font-weight:600;margin:12px 0 6px}
+input,select,textarea{width:100%;padding:10px;line-height:1.36}
+textarea{resize:vertical;min-height:82px}
+[dir=ltr]:is(input,textarea,select){font-family:Arial,sans-serif;font-size:14px;line-height:1.45}
+select,input{min-height:42px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+#suggest{display:block;background:var(--teal);color:white;border:0;padding:12px;margin-top:12px;width:100%}
+#suggest:hover{background:#004c48}
+#match{color:#08645a;font-size:13px;line-height:1.75;margin:8px 0 0}
+#match bdi{display:inline-block;font:600 12px Arial;background:#e5f5ed;padding:4px 6px;border-radius:5px;margin:2px}
+#projects{display:flex;flex-direction:column;gap:5px}
+.prow{display:flex;align-items:center;border:1px solid var(--line);background:#fff;border-radius:8px;padding:6px 9px;gap:7px}
+.prow.current{background:#effaf6;border-color:#c0e5dc}
+.prow label{font:600 14px Arial;margin:0;display:flex;align-items:center;gap:8px;cursor:pointer;flex-grow:1}
+.prow input{width:17px;height:17px;min-height:0;accent-color:var(--teal);margin:0}
+.prow button{font:16px Arial;padding:4px 8px;border-color:transparent;background:transparent}
+.prow button:hover{background:#d4ece9}
+.prow .ordinal{font:12px Arial;color:var(--teal)}
+summary{font-size:14px;cursor:pointer;font-weight:600;line-height:1.6}
+.preview{position:sticky;top:92px;min-width:0}
+.paperbar{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:2px 1px 13px;font-size:13px;color:var(--sub)}
+#info{color:var(--teal);font-size:13px}
+#info.warn{color:#9a3600;font-weight:bold}
+#wrap{margin:0 auto;direction:ltr;position:relative;width:100%}
+#paper{transform-origin:top left;width:210mm;min-height:297mm;background:#fff;box-shadow:0 8px 28px #17384614;border-radius:2px;padding:12.5mm 14mm 11mm;color:#192f40;font:10.5pt/1.3 Calibri,Carlito,Arial,sans-serif;overflow-wrap:anywhere}
+#paper p{margin:0;white-space:pre-wrap}
+#paper a{color:#075f79;text-decoration:underline;text-underline-offset:1px}
+#paper .name{font-weight:bold;color:#102e47;font-size:24pt;line-height:1.15}
+#paper .title{font-size:12pt;color:#006963;font-weight:bold;margin:2pt 0}
+#paper .contact{font-size:9.7pt;margin:1pt 0;color:#344c5b}
+#paper .summary{margin-top:7pt}
+#paper .section{margin:9pt 0 4pt;padding-bottom:1pt;font-size:11pt;letter-spacing:.22pt;line-height:1.25;color:#006963;border-bottom:.7pt solid #a2c3c4;font-weight:700}
+#paper .item{color:#102e47;margin:4pt 0 2pt;font-size:10.7pt}
+#paper .row{margin:1.7pt 0}
+#paper .bullet{position:relative;padding-left:12pt;margin-bottom:2.2pt}
+#paper .bullet:before{content:'•';display:block;position:absolute;left:1pt;color:#006963}
+#paper b{font-weight:700}
+#filename{font:12px Arial;color:#466575;word-break:break-word;text-align:center;margin:14px 0}
+@media(max-width:920px){main{padding:16px;grid-template-columns:minmax(310px,2fr) minmax(0,3fr);gap:16px}.card{padding:15px}}
+@media(max-width:740px){.bar{padding:10px 12px;gap:10px;flex-wrap:wrap}.brand{height:36px;width:36px}h1{font-size:16px}.actions{gap:5px}.actions button{padding:8px 10px;font-size:12px}main{display:flex;flex-direction:column;padding:12px}.side,.preview{width:100%;position:static}.preview{order:1}#wrap{overflow:hidden}.card{padding:16px}}
+@media(max-width:440px){.actions{width:100%}.actions button{flex:1}.pair{gap:7px}}
+@page{size:A4;margin:0}
+@media print{body,html,main,.preview,#wrap{margin:0!important;padding:0!important;width:auto!important;min-height:0!important;height:auto!important;display:block!important;position:static!important;background:white!important;overflow:visible!important}header,.side,.paperbar,#filename{display:none!important}#paper{box-shadow:none;transform:none!important;width:210mm;min-height:auto;border-radius:0}#paper p{break-inside:avoid}#paper .section,#paper .item{break-after:avoid}}
+</style>
+</head>
+<body>
+<header><div class="bar"><span class="brand">K</span><div><h1>تخصيص الريزيوم</h1><small>Khaled Waleed Ba Tais</small></div>
+<div class="actions"><button id="saveDoc" type="button">تنزيل Word</button><button class="ghost" id="print" type="button">طباعة / حفظ PDF</button></div></div></header>
+<main>
+<div class="side">
+<section class="card">
+<h2>الفرصة المستهدفة</h2>
+<div class="pair">
+<div><label for="company">الشركة</label><input dir="auto" id="company" maxlength="70" placeholder="اسم الشركة"></div>
+<div><label for="type">نوع الفرصة</label><select id="type"><option value="intern">تدريب</option><option value="job">وظيفة</option></select></div>
+</div>
+<label for="track">المسار المهني</label><select id="track" dir="ltr"></select>
+<label for="role">المسمى كما في الإعلان</label><input id="role" maxlength="84" dir="ltr">
+<label for="job">وصف الوظيفة ومتطلباتها</label>
+<textarea id="job" rows="4" dir="auto" placeholder="الصق نص الإعلان هنا، وخصوصًا المهام والمهارات المطلوبة."></textarea>
+<button id="suggest" type="button">اقتراح المشاريع والمهارات</button>
+<div id="match" aria-live="polite"></div>
+<p>رتّب المشاريع بحسب كلمات الإعلان والمسار المختار. يُستخدم اسم الشركة لتسمية الملف. وصف الإعلان يبقى في هذه الصفحة ولا يُضاف إلى السيرة.</p>
+</section>
+<section class="card">
+<h2>نص السيرة بالإنجليزية</h2>
+<label for="available">موعد التفرغ</label><input id="available" maxlength="105" dir="ltr">
+<label for="profile">النبذة المهنية</label><textarea id="profile" dir="ltr" rows="5" maxlength="430"></textarea>
+<label for="focus">جملة اختيارية تربط خبرتك بعمل الشركة</label>
+<textarea id="focus" dir="ltr" rows="2" maxlength="185" placeholder="I’m interested in applying on-device vision to solar panel inspection."></textarea>
+<p>تتغيّر النبذة والاختيارات المقترحة عند تغيير المسار. راجع الجملة الأخيرة عند الانتقال لشركة أخرى.</p>
+</section>
+<section class="card">
+<h2>المشاريع وترتيبها</h2><p>اختر حتى أربعة مشاريع. يغيّر السهم ترتيب المشروع في السيرة. ابدأ بأقرب تجربة لمهام الوظيفة.</p>
+<div id="projects"></div>
+</section>
+<details class="card" id="edits"><summary>تعديل مهاراتك ونقاط المشاريع</summary>
+<div id="editArea"></div></details>
+<details class="card"><summary>قبل إرسال الملف</summary>
+<p>ابدأ بنسخة جديدة لكل شركة. تأكد من المسمى وفترة التفرغ وأهلية التدريب، وراجع كل جملة أضفتها. الاقتراحات مبنية على تطابق كلمات مع خبرات محددة وليست تقديرًا لفرصة القبول.</p>
+<p>عند حفظ PDF، اختر A4 وألغِ رؤوس الصفحات وتذييلاتها في نافذة الطباعة. راجع فواصل الصفحات في Word بعد التنزيل.</p>
+<p>يعمل الملف محليًا دون إرسال وصف الوظيفة أو حفظه. نزّل النسخة قبل إغلاق الصفحة، لأن التعديلات مؤقتة.</p>
+</details>
+</div>
+<div class="preview">
+<div class="paperbar"><strong>معاينة الريزيوم</strong><span id="info" aria-live="polite"></span></div>
+<div id="wrap"><article id="paper" dir="ltr" lang="en"></article></div><p id="filename" dir="ltr"></p>
+</div>
+</main>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const P={"name":"Khaled Waleed Ba Tais","sa":"+966 55 655 7159","my":"+60 11 2409 6972","email":"khaled0wleed@gmail.com","projects":{"aqua":{"title":"AquaGuard","description":"computer vision for pool monitoring","url":"https://github.com/khh4lid/aquaguard-ai","date":"2026","body":"Compared three segmentation models and four person detectors. On validation data, YOLOv8m-seg reached 95.12% pool mask mAP@0.50 and YOLOv9c reached 92.24% child AP@0.50.","tags":["computer vision","YOLO","object detection","segmentation","OpenCV","model evaluation","deep learning","PyTorch"]},"clima":{"title":"ClimaShield","description":"offline greenhouse control","url":"https://github.com/3bdullah-waleed/ClimaShield","date":"2026","body":"Integrated camera and sensor inputs on a Raspberry Pi 5 to automate shade and irrigation offline. The team’s YOLOv8n model screened nine tomato leaf classes at 86.4% mAP@0.50.","tags":["computer vision","YOLO","Raspberry Pi","IoT","edge AI","sensors","embedded","agriculture","OpenCV","automation"]},"fruit":{"title":"DragonFruit-MY","description":"first author, SSRN preprint","url":"https://ssrn.com/abstract=7642359","date":"2026","body":"Split 750 field photos by fruit identity to prevent leakage across training, validation and test sets. The YOLOv8n detector reached 0.966 mAP@0.50 on a dataset of 727 fruits.","tags":["data science","data analysis","model evaluation","machine learning","dataset","classification","research","deep learning","YOLO","data quality"]},"drone":{"title":"Drone navigation","description":"simulation research at Taylor’s University","url":"https://github.com/khh4lid/dns-webots-simulation","date":"2026","body":"Built four Webots environments and a Python tool to evaluate drone navigation with moving obstacles. Verified simulated LiDAR readings against obstacle geometry to within 5 cm.","tags":["Python","Webots","robotics","LiDAR","simulation","drone","reinforcement learning","evaluation","testing","navigation","research"]},"bina":{"title":"BINA","description":"Arabic Sign Language capstone","url":"https://binna-ai.github.io/bina-demo/","date":"2026","body":"Built a Dart interface to relay watch audio over Bluetooth Low Energy through a Flutter app. Connected sign lookup to a Cloudflare Workers API and tested sign playback at 15 fps on an ESP32-S3 watch.","tags":["Dart","Flutter","BLE","ESP32-S3","Cloudflare Workers","REST APIs","embedded","IoT","sign language","accessibility","backend","mobile"]},"lift":{"title":"U-Lift","description":"lift condition monitoring","url":"https://github.com/kinchung99/U-Lift","date":"Dec 2026","body":"Integrated a Raspberry Pi 5 and touchscreen kiosk, tested the prototype in a working lift and verified offline ride data replay. Fixed a chart update bug in the kiosk’s lift selector.","tags":["Raspberry Pi","hardware","IoT","sensors","embedded","integration","testing","predictive maintenance","debugging","automation","edge AI"]},"sign":{"title":"SignBridge","description":"hardware and integration lead","url":"https://github.com/khh4lid/SignBridge","date":"May 2026","body":"Led camera and Raspberry Pi 5 integration for an offline Arabic sign-to-speech device. Presented the work at the 9th Taylor’s International SEARCH Conference.","tags":["camera","Raspberry Pi","integration","accessibility","sign language","hardware","speech","computer vision","edge AI","Arabic"]},"solar":{"title":"DustVision-KSA","description":"solar panel inspection","url":"https://github.com/khh4lid/DustVision-KSA","date":"2026","body":"Connected a YOLO11n detector to a ResNet50 classifier by cropping and preprocessing individual panel images. The team classifier achieved 87.8% accuracy across five panel conditions.","tags":["solar","inspection","computer vision","object detection","YOLO","CNN","ResNet50","classification","energy","manufacturing","defect detection"]}},"aliases":{"computer vision":["image processing","رؤية حاسوبية","الرؤية الحاسوبية"],"YOLO":["yolov8","yolov8n","yolov9","yolo11"],"classification":["classifier","تصنيف"],"object detection":["detection","كشف الأجسام"],"segmentation":["instance segmentation","semantic segmentation"],"Raspberry Pi":["raspberry pi 5","رازبيري"],"embedded":["firmware","أنظمة مدمجة"],"sensors":["sensor","حساسات"],"IoT":["internet of things","إنترنت الأشياء"],"BLE":["bluetooth","bluetooth low energy"],"ESP32-S3":["esp32"],"edge AI":["edge computing","on device"],"REST APIs":["api","apis","rest","restful"],"machine learning":["ml","تعلم الآلة"],"data science":["علوم البيانات"],"data analysis":["analytics","تحليل البيانات"],"dataset":["datasets"],"model evaluation":["evaluation","validation"],"robotics":["robot","robots","روبوتات"],"simulation":["محاكاة"],"drone":["drones","uav","طائرات بدون طيار"],"solar":["photovoltaic","pv","طاقة شمسية"],"inspection":["quality inspection","فحص"],"sign language":["لغة الإشارة"],"research":["researcher","بحث"],"reinforcement learning":["ppo","rl"],"CNN":["convolutional neural networks"],"Cloudflare Workers":["cloudflare"],"Python":["بايثون"]},"links":{"portfolio":"https://khh4lid.github.io/portfolio/","gh":"https://github.com/khh4lid","li":"https://www.linkedin.com/in/khaled-ba-tais-43b9153b2/","paper":"https://ssrn.com/abstract=7642359","bina":"https://binna-ai.github.io/bina-demo/","clima":"https://github.com/3bdullah-waleed/ClimaShield","aqua":"https://github.com/khh4lid/aquaguard-ai","sign":"https://github.com/khh4lid/SignBridge","solar":"https://github.com/khh4lid/DustVision-KSA","drone":"https://github.com/khh4lid/dns-webots-simulation","lift":"https://github.com/kinchung99/U-Lift","nxt":"https://krackeddevs.com/ainxt","talk":"https://khh4lid.github.io/portfolio/#w-talkbim"},"tracks":{"cv":{"title":"Computer Vision","role":"Computer Vision","profile":"Final-year computer science student and research assistant with experience evaluating object detectors and running vision models on Raspberry Pi. First author of the DragonFruit-MY dataset preprint.","picks":["aqua","clima","solar","fruit","sign","drone","bina","lift"],"skills":[["Python","PyTorch","scikit-learn","NumPy","pandas"],["OpenCV","YOLO","object detection","instance segmentation"],["Git","Linux","Docker","REST APIs","SQLite","Raspberry Pi 5"]]},"edge":{"title":"Edge AI and IoT","role":"Edge AI","profile":"Final-year computer science student integrating cameras, sensors and on-device inference into working prototypes. Led hardware integration for the SignBridge Arabic sign-to-speech device.","picks":["clima","lift","bina","sign","aqua","solar","drone","fruit"],"skills":[["Python","PyTorch","OpenCV","YOLO","Dart"],["Raspberry Pi 5","ESP32-S3","Arduino","MQTT","BLE"],["Linux","Git","Flutter","REST APIs","Cloudflare Workers"]]},"research":{"title":"Robotics and Research","role":"Robotics Research","profile":"Computer science student and part-time research assistant at Taylor’s University. Built Webots environments for LiDAR navigation and documented a field dataset as first author of DragonFruit-MY.","picks":["drone","fruit","bina","sign","aqua","clima","lift","solar"],"skills":[["Python","PyTorch","scikit-learn","NumPy","pandas"],["Webots","LiDAR","reinforcement learning simulation","OpenCV","YOLO"],["Linux","Git","Docker","Raspberry Pi 5","ESP32-S3"]]},"ml":{"title":"Applied AI and Machine Learning","role":"Machine Learning","profile":"Final-year computer science student with experience preparing image datasets, evaluating detection models and integrating classifiers into working applications. First author of DragonFruit-MY.","picks":["fruit","aqua","solar","clima","drone","bina","lift","sign"],"skills":[["Python","PyTorch","scikit-learn","NumPy","pandas","TensorFlow"],["YOLO","OpenCV","model evaluation","classification","data preprocessing"],["Git","Linux","Docker","REST APIs","SQLite"]]},"data":{"title":"Data Science","role":"Data Science","profile":"Computer science student in the Data Science extension at Taylor’s University. First author of a dataset preprint covering 727 fruits, with experience in data splitting, validation and model comparison.","picks":["fruit","aqua","drone","solar","clima","lift","bina","sign"],"skills":[["Python","pandas","NumPy","scikit-learn","PyTorch","XGBoost"],["Data quality","classification","model evaluation","image preprocessing"],["Git","SQLite","Linux","Docker","REST APIs"]]},"software":{"title":"Software and AI Platforms","role":"Software Engineering","profile":"Final-year computer science student who builds interfaces between mobile apps, cloud services and embedded devices. Worked on a Flutter watch integration and a Raspberry Pi monitoring kiosk.","picks":["bina","lift","drone","sign","clima","solar","fruit","aqua"],"skills":[["Python","Dart","Flutter","SQLite"],["REST APIs","Cloudflare Workers","D1","R2","BLE"],["Git","Linux","Docker","Raspberry Pi 5","ESP32-S3"]]},"access":{"title":"Assistive Technology","role":"Assistive Technology","profile":"Research assistant working on Malaysian Sign Language avatar clips at Taylor’s University. Built hardware and mobile interfaces for Arabic sign recognition and playback.","picks":["sign","bina","fruit","drone","aqua","clima","solar","lift"],"skills":[["Python","PyTorch","OpenCV","MediaPipe","Dart"],["Computer vision","gesture recognition","BLE","Flutter"],["Raspberry Pi 5","ESP32-S3","REST APIs","Git","Linux"]]}},"groups":["Programming and data","Specialties","Tools and systems"]};
+const keys=Object.keys(P.projects);
+const origTitle=document.title;
+const draft={selected:[],skills:[],text:{}};
+const make=(tag,txt='')=>{const e=document.createElement(tag);e.textContent=txt;return e};
+const clean=t=>String(t).replace(/[\x00-\x1F\x7F]/g,' ').replace(/\s+/g,' ').trim();
+const term=t=>' '+t.normalize('NFKC').toLowerCase().replace(/[^a-z0-9+\u0600-\u06ff]+/g,' ').replace(/\s+/g,' ').trim()+' ';
+const tracks=Object.keys(P.tracks);
+for (let k of tracks){const option=make('option',P.tracks[k].title);option.value=k;$('track').append(option)}
+function preset(){
+ const tr=P.tracks[$('track').value];
+ $('role').value=tr.role+($('type').value==='intern'?' Intern':'');
+ $('profile').value=tr.profile;
+ $('available').value=$('type').value==='intern'?'Available for a six-month internship from April 2027':'';
+ draft.selected=tr.picks.slice(0,3);draft.skills=tr.skills.map(x=>x.slice());$('match').replaceChildren();
+ editControls(); projectControls();update()
+}
+function suggest(){
+ const tr=P.tracks[$('track').value],ad=term($('job').value+' '+$('role').value);
+ const match=tag=>[tag,...(P.aliases[tag]||[])].some(t=>ad.includes(term(t)));
+ const score=id=>P.projects[id].tags.reduce((acc,tag)=>acc+(match(tag)?1:0),0);
+ let rank=Array.from(new Set([...tr.picks,...keys]));
+ rank.sort((a,b)=>score(b)-score(a));
+ draft.selected=rank.slice(0,3);
+ draft.skills=tr.skills.map(s=>s.slice().sort((a,b)=>Number(match(b))-Number(match(a))));
+ let hits=[...new Set(draft.selected.flatMap(i=>P.projects[i].tags).concat(draft.skills.flat()).filter(match))];
+ $('match').replaceChildren(document.createTextNode(hits.length?'تطابق مع خبراتك   ':'اعتمدت ترتيب المسار لعدم وجود كلمات مطابقة.'));
+ for(let tag of hits.slice(0,10))$('match').append(make('bdi',tag));
+ editControls();projectControls();update()
+}
+function projectControls(){
+ const root=$('projects');root.replaceChildren();
+ for(const id of [...draft.selected,...keys.filter(id=>!draft.selected.includes(id))]){
+  let i=draft.selected.indexOf(id),row=make('div'),lab=make('label'),check=make('input');
+  row.className='prow'+(i<0?'':' current');check.type='checkbox';check.checked=i>=0;check.disabled=i<0&&draft.selected.length>=4;
+  check.onchange=()=>{if(check.checked)draft.selected.push(id);else draft.selected.splice(i,1);projectControls();editControls();update()};
+  lab.append(check,make('bdi',P.projects[id].title));row.append(lab);
+  if(i>=0){
+   let ord=make('span',String(i+1));ord.className='ordinal';row.append(ord);
+   for(let step of [-1,1]){let b=make('button',step===1?'↓':'↑');b.setAttribute('aria-label',(step===1?'إنزال ':'رفع ')+P.projects[id].title);b.disabled=i+step<0||i+step>=draft.selected.length;
+   b.onclick=()=>{let ar=draft.selected;[ar[i],ar[i+step]]=[ar[i+step],ar[i]];projectControls();editControls();update()};row.append(b)}
+  }
+  root.append(row)
+ }
+}
+function editControls(){
+ const root=$('editArea');root.replaceChildren();
+ function area(id,title,v,change){
+  let a=make('textarea'),lab=make('label',title);lab.htmlFor=id;lab.dir='ltr';a.id=id;a.dir='ltr';a.rows=3;a.maxLength=400;a.value=v;a.oninput=()=>{change(a.value);update()};root.append(lab,a)
+ }
+ draft.skills.forEach((s,i)=>area('sk'+i,P.groups[i],s.join(', '),val=>draft.skills[i]=val.split(',').map(clean).filter(Boolean)));
+ for(let id of draft.selected)area('item'+id,P.projects[id].title,draft.text[id]??P.projects[id].body,v=>draft.text[id]=v);
+}
+function content(){
+ const lines=[];
+ function put(kind,...parts){const spans=parts.map(v=>typeof v==='string'?{s:v}:v).filter(x=>x.s);if(spans.some(x=>x.s.trim()))lines.push({kind,spans})}
+ const bold=(s,url)=>({s,b:true,url}),link=(s,url)=>({s,url});
+ put('name',P.name);
+ put('title',clean($('role').value)||P.tracks[$('track').value].title);
+ put('contact','Subang Jaya, Malaysia    ',link(P.email,'mailto:'+P.email),'    '+P.my+' (MY)    '+P.sa+' (KSA)');
+ put('contact',link('github.com/khh4lid',P.links.gh),'    ',link('linkedin.com/in/khaled-ba-tais-43b9153b2',P.links.li),'    ',link('khh4lid.github.io/portfolio',P.links.portfolio));
+ put('summary',clean($('profile').value+' '+$('focus').value));
+ put('row',bold(clean($('available').value)));
+ put('section','EDUCATION');
+ put('item',bold('Taylor’s University, Malaysia'),'    Expected graduation in 2027');
+ put('row','Bachelor of Computer Science (Honours), Data Science extension');
+ put('row',bold('CGPA 3.73/4.00'),'    Dean’s List for five consecutive semesters');
+ if(draft.skills.some(s=>s.length)){put('section','TECHNICAL SKILLS');draft.skills.forEach((s,i)=>{if(s.length)put('row',bold(P.groups[i]),'   '+s.join(', '))})}
+ put('section','RESEARCH EXPERIENCE');
+ put('item',bold('Research Assistant, Taylor’s University'),'    Part-time, Oct 2026 – Present');
+ put('bullet','Prepared Malaysian Sign Language clips for the TalkBIM avatar. Standardized framing and sign boundaries to smooth transitions between consecutive signs.');
+ if(draft.selected.length){
+  put('section','SELECTED PROJECTS');
+  for(let id of draft.selected){const p=P.projects[id];put('item',bold(p.title,p.url),', '+p.description+'    '+p.date);put('bullet',clean(draft.text[id]??p.body))}
+ }
+ put('section','AWARDS & RESEARCH');
+ put('row',bold('AI NXT 2026',P.links.nxt),'   3rd Runner-Up with U-Lift, Enterprise AI Hackathon, Malaysia.');
+ put('row',bold('Darb Hackathon 2026'),'   1st Place in Digital Education with SignBridge, Malaysia.');
+ put('row',bold('ClimaShield'),'   Finalist at KFUPM’s GSR Hackathon (top 25 of 225+ teams) and the Asian Hackathon for Green Future (top 33 of 439 teams).');
+ if(!draft.selected.includes('fruit'))put('row',bold('DragonFruit-MY',P.links.paper),'   First author of an SSRN preprint on disease and ripeness assessment for 727 fruits.');
+ put('row',bold('Languages'),'   Arabic (native), English (professional working proficiency).');
+ return lines;
+}
+function nameFile(){
+ const slug=s=>s.normalize('NFKC').replace(/[^A-Za-z\u0600-\u06ff0-9]+/g,'_').replace(/^_+|_+$/g,'').slice(0,52);
+ return ['Khaled_Ba_Tais',slug($('company').value),slug($('role').value)||'Resume'].filter(Boolean).join('_')
+}
+function resize(){
+ const panel=$('paper'),wrap=$('wrap');
+ const scale=Math.min(1,wrap.parentNode.clientWidth/panel.offsetWidth);
+ wrap.style.width=panel.offsetWidth*scale+'px';wrap.style.height=panel.offsetHeight*scale+'px';panel.style.transform='scale('+scale+')';
+ const overflow=panel.scrollHeight>1124;
+ $('info').textContent=overflow?'النص يتجاوز صفحة A4. اختصره قبل التصدير.':'صفحة واحدة  ·  A4';
+ $('info').className=overflow?'warn':''
+}
+function update(){
+ const paper=$('paper');paper.replaceChildren();
+ for(let {kind,spans} of content()){
+  let p=make('p');p.className=kind;
+  for(let piece of spans){
+   let v=make(piece.b?'b':'span',piece.s);
+   if(piece.url){const a=make('a');a.href=piece.url;a.target='_blank';a.rel='noopener noreferrer';a.append(v);p.append(a)}else p.append(v)
+  }
+  paper.append(p)
+ }
+ $('filename').textContent=nameFile()+'.docx';resize()
+}
+const xml=x=>x.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&apos;');
+const enc=new TextEncoder();
+function pack(files){
+ const bytes=(n,x)=>Array.from({length:n},(_,i)=>x>>>(8*i)&255);
+ const crc=data=>{let c=0xffffffff;for(let n of data){c^=n;for(let i=0;i<8;i++)c=(c>>>1)^((c&1)?0xedb88320:0)}return (c^0xffffffff)>>>0};
+ let out=[],directory=[],pos=0,dl=0;
+ for(let [f,s] of Object.entries(files)){
+  let n=enc.encode(f),d=enc.encode(s);
+  let info=[20,0,0,8,0,0,0,0,33,0,...bytes(4,crc(d)),...bytes(4,d.length),...bytes(4,d.length),...bytes(2,n.length),0,0];
+  let a=Uint8Array.from([80,75,3,4,...info,...n]),b=Uint8Array.from([80,75,1,2,20,0,...info,0,0,0,0,0,0,0,0,0,0,...bytes(4,pos),...n]);
+  out.push(a,d);directory.push(b);pos+=a.length+d.length;dl+=b.length
+ }
+ let count=bytes(2,directory.length),end=Uint8Array.from([80,75,5,6,0,0,0,0,...count,...count,...bytes(4,dl),...bytes(4,pos),0,0]);
+ return new Blob([...out,...directory,end],{type:'application/vnd.openxmlformats-officedocument.wordprocessingml.document'})
+}
+function word(){
+ const ns='http://schemas.openxmlformats.org/wordprocessingml/2006/main',r='http://schemas.openxmlformats.org/officeDocument/2006/relationships',rel='http://schemas.openxmlformats.org/package/2006/relationships';
+ let urls=[],paras=[];
+ const style={name:[48,'102E47',0,30,590],title:[25,'006963',10,45,325],contact:[20,'384E5F',0,10,260],section:[23,'006963',155,56,300],summary:[21,'192F40',130,43,272],row:[21,'192F40',0,38,272],item:[22,'102E47',70,38,280],bullet:[21,'192F40',0,46,272]};
+ for(let {kind,spans} of content()){
+  const [size,color,before,after,leading]=style[kind],isHeading=kind==='section',isBullet=kind==='bullet';
+  let border=isHeading?'<w:pBdr><w:bottom w:val="single" w:sz="5" w:space="1" w:color="A2C3C4"/></w:pBdr>':'';
+  let pr=((kind==='item'||isHeading)?'<w:keepNext/>':'')+(isBullet?'<w:numPr><w:ilvl w:val="0"/><w:numId w:val="1"/></w:numPr>':'')+border+'<w:spacing w:before="'+before+'" w:after="'+after+'" w:line="'+leading+'" w:lineRule="atLeast"/>'+(isHeading?'<w:outlineLvl w:val="0"/>':'');
+  let runs=spans.map(x=>{
+   const b=x.b||['name','title','section'].includes(kind);
+   let t='<w:r><w:rPr><w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Arial"/>'+(b?'<w:b/>':'')+'<w:color w:val="'+(x.url?'075F79':color)+'"/><w:sz w:val="'+size+'"/>'+(x.url?'<w:u w:val="single"/>':'')+'</w:rPr><w:t xml:space="preserve">'+xml(x.s)+'</w:t></w:r>';
+   return x.url?'<w:hyperlink r:id="link'+urls.push(x.url)+'">'+t+'</w:hyperlink>':t
+  }).join('');
+  paras.push('<w:p><w:pPr>'+pr+'</w:pPr>'+runs+'</w:p>')
+ }
+ const relationships=s=>'<Relationships xmlns="'+rel+'">'+s+'</Relationships>';
+ const files={
+ '[Content_Types].xml':'<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/word/document.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"/><Override PartName="/word/numbering.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.numbering+xml"/></Types>',
+ '_rels/.rels':relationships('<Relationship Id="main" Type="'+r+'/officeDocument" Target="word/document.xml"/>'),
+ 'word/document.xml':'<w:document xmlns:w="'+ns+'" xmlns:r="'+r+'"><w:body>'+paras.join('')+'<w:sectPr><w:pgSz w:w="11906" w:h="16838"/><w:pgMar w:top="660" w:bottom="660" w:left="795" w:right="795" w:header="0" w:footer="0" w:gutter="0"/></w:sectPr></w:body></w:document>',
+ 'word/numbering.xml':'<w:numbering xmlns:w="'+ns+'"><w:abstractNum w:abstractNumId="0"><w:multiLevelType w:val="singleLevel"/><w:lvl w:ilvl="0"><w:start w:val="1"/><w:numFmt w:val="bullet"/><w:lvlText w:val="•"/><w:lvlJc w:val="left"/><w:pPr><w:tabs><w:tab w:val="num" w:pos="245"/></w:tabs><w:ind w:left="245" w:hanging="233"/></w:pPr><w:rPr><w:rFonts w:ascii="Arial" w:hAnsi="Arial"/><w:color w:val="006963"/><w:sz w:val="18"/></w:rPr></w:lvl></w:abstractNum><w:num w:numId="1"><w:abstractNumId w:val="0"/></w:num></w:numbering>',
+ 'word/_rels/document.xml.rels':relationships('<Relationship Id="numbering" Type="'+r+'/numbering" Target="numbering.xml"/>'+urls.map((v,i)=>'<Relationship Id="link'+(i+1)+'" Type="'+r+'/hyperlink" Target="'+xml(v)+'" TargetMode="External"/>').join(''))
+ };
+ return pack(files)
+}
+$('saveDoc').onclick=()=>{const url=URL.createObjectURL(word()),a=document.createElement('a');a.href=url;a.download=nameFile()+'.docx';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),30000)};
+$('print').onclick=()=>{document.title=nameFile();window.print()};
+window.addEventListener('afterprint',()=>{document.title=origTitle;resize()});
+window.addEventListener('resize',resize);
+for(const id of ['company','role','profile','available','focus'])$(id).oninput=update;
+$('type').onchange=()=>{let value=$('role').value;const role=P.tracks[$('track').value].role;if([role,role+' Intern'].includes(value))$('role').value=role+($('type').value==='intern'?' Intern':'');$('available').value=$('type').value==='intern'?'Available for a six-month internship from April 2027':'';update()};
+$('track').onchange=preset;
+$('suggest').onclick=suggest;
+preset()
+</script></body></html>
