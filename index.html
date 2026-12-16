@@ -1341,6 +1341,16 @@
 @media(min-width:961px){#w-dust{display:grid;grid-template-columns:1fr 1fr;align-items:center}#w-dust .mw-media{height:100%;min-height:240px}}
 @media(max-width:960px){#u-lift .pc-info{max-width:none}#u-lift .lift-picture{flex:auto;height:min(90vw,450px)}#u-lift .lift-gallery{height:auto}#u-lift .gallery-picks button{flex-direction:column;min-width:0;padding:5px}#u-lift .gallery-picks img{width:100%;height:45px}.hero .portrait{width:min(60vw,35svh,340px)}}
 @media(max-width:580px){.hero .hero-actions a{font-size:11px;letter-spacing:.03em;padding:11px 13px;gap:5px;min-height:42px}.hero .hero-actions{gap:6px}.hero .hero-bottom{padding-inline:9px}.hero .portrait{width:min(69vw,36svh)}}
+
+.demo-index{max-width:1180px;margin:0 auto 28px;padding:0 18px;display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+.demo-index a{display:flex;flex-direction:column;gap:4px;padding:14px 16px;border:1px solid #fff2;background:#151515;border-radius:15px;color:#eee;text-align:left}
+.demo-index a:hover,.demo-index a:focus-visible{border-color:var(--amber);background:#251c17}
+.demo-index strong{font:600 17px/1.25 Kanit,sans-serif}
+.demo-index span,.model-note{font:400 12px/1.55 var(--mono);color:#ffad73}
+.model-note{font-size:11px;color:#c3cbd2}
+@media(max-width:960px){.demo-index{grid-template-columns:repeat(2,minmax(0,1fr))}.demo-index a:last-child{grid-column:1/-1;flex-direction:row;justify-content:space-between;flex-wrap:wrap}.demo-index a{padding:12px}.demo-index span{font-size:11px}}
+@media(max-width:460px){.hero .hero-actions{display:grid;grid-template-columns:1fr 1fr;width:min(100%,340px)}.hero .hero-actions .btn-contact{grid-column:1/-1;grid-row:1}.hero .hero-actions a{min-height:44px}}
+@media(prefers-reduced-motion:reduce){html,body{scroll-behavior:auto!important}.fade{opacity:1!important;transform:none!important}}
 </style>
 <noscript><style>.fade{opacity:1;transform:none}.marquee,.toggle-nav,.gallery-picks,.world-picks{display:none!important}nav .links{display:flex;flex-wrap:wrap}.hero nav{flex-wrap:wrap} 
 </style></noscript>
@@ -1411,7 +1421,7 @@
     </div>
 
     <h2 class="grad-text fade" data-d="0">About me</h2>
-    <p class="about-text" id="aboutText">I’m Khaled, a final-year computer science student and research assistant at Taylor’s University in Malaysia. I build computer vision systems for small devices. My work ranges from a camera that helps control greenhouse shade to a watch that plays sign language clips.</p>
+    <p class="about-text" id="aboutText">I’m Khaled, a final-year computer science student and research assistant at Taylor’s University in Malaysia. I build computer vision systems for small devices. At Taylor’s, I work on Malaysian Sign Language translation. My projects also include a greenhouse controller and a lift monitor that keeps recording when the signal drops.</p>
     <div class="about-actions">
       <a href="#research" class="btn-ghost">My research <span aria-hidden="true">↓</span></a>
       <a href="https://github.com/khh4lid" rel="noopener" target="_blank" class="btn-ghost">GitHub <span aria-hidden="true">↗</span></a>
@@ -1712,7 +1722,14 @@
   <!-- ================= PROJECTS ================= -->
   <section class="projects" id="work">
     <h2 class="grad-text">Projects</h2>
-    <div class="deck">
+    <div class="demo-index" aria-label="Project shortcuts" role="group">
+<a href="climashield_3d.html" target="_blank" rel="noopener"><strong>ClimaShield</strong><span>Explore in 3D ↗</span></a>
+<a href="https://aquaguard-aii.lovable.app/" target="_blank" rel="noopener"><strong>AquaGuard</strong><span>Pool monitoring ↗</span></a>
+<a href="https://signbridge-sand.vercel.app/" target="_blank" rel="noopener"><strong>SignBridge</strong><span>Sign to speech ↗</span></a>
+<a href="https://binna-ai.github.io/bina-demo/" target="_blank" rel="noopener"><strong>BINA</strong><span>Try the prototype ↗</span></a>
+<a href="https://kinchung99.github.io/U-Lift/" target="_blank" rel="noopener"><strong>U-Lift</strong><span>Live dashboard ↗</span></a>
+</div>
+<div class="deck">
         <article class="pcard" data-i="0">
           <div class="pc-tab">
             <span class="pc-num grad-text">01</span>
@@ -1723,10 +1740,8 @@
                 <span class="lchip"><img src="assets/05da7fd06732.png" alt="3D" loading="lazy" decoding="async"></span>
                 <span>Try in 3D</span><span class="arr">&#8599;</span>
               </button>
-              <a href="https://drive.google.com/drive/folders/1bH0xas07lQXjcUZay1O06GuGXOgGdE6n?usp=sharing" target="_blank" rel="noopener" class="btn-act" title="Project files on Google Drive">
-                <span class="lchip"><img src="assets/f8f1f2ddcc97.png" alt="Google Drive" loading="lazy" decoding="async"></span>
-                <span>Project Files</span>
-              </a>
+              <a href="https://github.com/3bdullah-waleed/ClimaShield/tree/main/Evaluations" target="_blank" rel="noopener" class="btn-act" title="ClimaShield model evaluations">
+                <span class="lchip"><img src="assets/7041d98a9f31.png" alt="" loading="lazy"></span>Evaluations ↗</a>
               <a href="https://github.com/3bdullah-waleed/ClimaShield" target="_blank" rel="noopener" class="btn-act" title="Source code on GitHub">
                 <span class="lchip"><img src="assets/7041d98a9f31.png" alt="GitHub" loading="lazy" decoding="async"></span>
                 <span>Source Code</span>
@@ -1815,7 +1830,7 @@
           <div class="pc-body">
             <div class="pc-info">
               <div class="pc-wins"><button type="button" class="pc-win" data-open="c-darb" aria-label="Show proof: Darb 2026 winner, MYR 2,000"><span class="lchip"><svg viewBox="0 0 24 24" fill="none" stroke="#B26A00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4h12v5a6 6 0 0 1-12 0V4z" fill="#FFC53D"/><path d="M6 6H3.5v1.5A3.5 3.5 0 0 0 6.5 11"/><path d="M18 6h2.5v1.5A3.5 3.5 0 0 1 17.5 11"/><path d="M12 15v3M9 21h6M10 18h4"/></svg></span><span class="pw-t">Darb 2026 winner, MYR 2,000</span><span class="pw-p" aria-hidden="true">+</span></button><button type="button" class="pc-win" data-open="c-search" aria-label="Show proof: Paper presenter, SEARCH 2026"><span class="lchip"><img src="data:image/webp;base64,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" alt="" width="19" height="19" loading="lazy" decoding="async"></span><span class="pw-t">Paper presenter, SEARCH 2026</span><span class="pw-p" aria-hidden="true">+</span></button></div>
-              <p class="pc-desc">I led camera and Raspberry Pi integration for our offline Arabic sign-to-speech prototype. Our team won the Digital Education track at Darb.</p>
+              <p class="pc-desc">I led camera and Raspberry Pi integration for our offline Arabic sign-to-speech prototype. Our team won the Digital Education track at Darb.</p><p class="model-note">If the model is asleep, select “Restart this Space” on Hugging Face.</p>
               <div class="proj-keys">
             <div class="pk-eyebrow">In plain words</div>
             <div class="pk-grid">
@@ -1975,7 +1990,7 @@
           <div class="rs-nums"><span><b>727</b> fruits</span><span><b>804</b> crops</span><span><b>893</b> boxes</span><span>YOLOv8n <b>0.966</b> mAP@0.5</span></div>
           <div class="rs-actions">
             <a class="rs-btn primary" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7642359" target="_blank" rel="noopener">Preprint &#8599;</a><a class="rs-btn" href="https://doi.org/10.5281/zenodo.21261532" target="_blank" rel="noopener">Dataset &#8599;</a>
-            <button type="button" class="rs-btn" data-cite="Ba Tais, K. W. K., &amp; Husin, H. S. (2026). DragonFruit-MY: A field-collected image dataset of dragon fruit jointly annotated for disease and ripeness assessment [Preprint]. SSRN. https://ssrn.com/abstract=7642359"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span>Cite</span></button>
+            <button type="button" class="rs-btn" data-cite="Ba Tais, K. W. K., &amp; Husin, H. S. (2026). DragonFruit-MY: A field-collected image dataset of dragon fruit jointly annotated for disease and ripeness assessment [Preprint]. SSRN. https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7642359"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span>Cite</span></button>
             <button type="button" class="more" data-open="r-dragon" aria-label="Details"><span class="ml">Details</span><i aria-hidden="true">+</i></button>
           </div>
         </div>
@@ -2184,7 +2199,6 @@
         </div>
         <div class="scrub-frame">
           <video class="scrub-vid" muted playsinline preload="metadata" disablepictureinpicture>
-            <source src="clip.webm" type="video/webm">
             <source src="clip.mp4" type="video/mp4">
           </video>
         </div>
@@ -2396,7 +2410,7 @@
   <div class="demo-modal" id="climaDemo" role="dialog" aria-modal="true" aria-label="ClimaShield interactive 3D demo">
     <div class="demo-shell">
       <div class="demo-bar">
-        <span class="t">ClimaShield <b>interactive 3D</b></span>
+        <a class="t" href="climashield_3d.html" target="_blank" rel="noopener">ClimaShield <b>Open 3D in a new tab ↗</b></a>
         <button type="button" class="demo-x" onclick="closeClimaDemo()" aria-label="Close 3D demo">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
         </button>
@@ -2434,14 +2448,18 @@
     const m=document.getElementById('climaDemo');
     const f=document.getElementById('climaDemoFrame');
     const l=document.getElementById('climaDemoLoad');
-    if(l) l.style.display='flex';
+    if(l) l.style.display=f.dataset.ready==='yes'?'none':'flex';
+    if(!m.classList.contains('open'))m.opener=document.activeElement;
     if(f && !f.getAttribute('src')){ f.setAttribute('src', f.dataset.src); }
     m.classList.add('open');
+    m.querySelector('.demo-x').focus({preventScroll:true});
     document.body.style.overflow='hidden';
   }
   function closeClimaDemo(){
     const m=document.getElementById('climaDemo');
-    if(m) m.classList.remove('open');
+    if(!m || !m.classList.contains('open')) return;
+    m.classList.remove('open');
+    m.opener?.focus({preventScroll:true});
     document.body.style.overflow='';
   }
   (function(){
@@ -2449,7 +2467,7 @@
     const f=document.getElementById('climaDemoFrame');
     const l=document.getElementById('climaDemoLoad');
     if(m) m.addEventListener('click',e=>{ if(e.target===m) closeClimaDemo(); });
-    if(f) f.addEventListener('load',()=>{ if(f.getAttribute('src') && l) l.style.display='none'; });
+    if(f) f.addEventListener('load',()=>{ if(f.getAttribute('src') && l){f.dataset.ready='yes';l.style.display='none';} });
     document.addEventListener('keydown',e=>{ if(e.key==='Escape') closeClimaDemo(); });
   })();
 
