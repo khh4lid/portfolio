@@ -191,8 +191,9 @@ function content(){
  put('row',bold('CGPA 3.73/4.00'),'    Dean’s List for five consecutive semesters');
  if(draft.skills.some(s=>s.length)){put('section','TECHNICAL SKILLS');draft.skills.forEach((s,i)=>{if(s.length)put('row',bold(P.groups[i]),'   '+s.join(', '))})}
  put('section','RESEARCH EXPERIENCE');
- put('item',bold('Research Assistant, Taylor’s University'),'    Part-time, Oct 2026 – Present');
- put('bullet','Prepared Malaysian Sign Language clips for the TalkBIM avatar. Standardized framing and sign boundaries to smooth transitions between consecutive signs.');
+ put('item',bold('Research Assistant, TalkBIM',P.links.talk),' | Taylor’s University','    Part-time, Oct 2026 – Present');
+ put('bullet','Developed a Flutter app for Malaysian Sign Language with Cloudflare Workers. Used YOLO and keypoint extraction to process sign videos. The vision workflow achieved 96% accuracy in simulation.');
+ put('bullet','Helped prepare 33 signs from 59 processed clips, matched speech and text to avatar clips, and implemented playback at 15 fps on an ESP32-S3 watch.');
  if(draft.selected.length){
   put('section','SELECTED PROJECTS');
   for(let id of draft.selected){const p=P.projects[id];put('item',bold(p.title,p.url),', '+p.description+'    '+p.date);put('bullet',clean(draft.text[id]??p.body))}

@@ -11,11 +11,11 @@
 <meta property="og:title" content="Khaled Waleed Ba Tais | Computer Vision &amp; Edge AI">
 <meta property="og:description" content="A lift monitor, a greenhouse controller and a sign language watch. Explore my work in embedded systems, assistive technology and robotics research.">
 <meta property="og:url" content="https://khh4lid.github.io/portfolio/">
-<meta property="og:image" content="https://khh4lid.github.io/portfolio/og.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
+<meta property="og:image" content="https://khh4lid.github.io/portfolio/award.webp">
+<meta property="og:image:width" content="2048">
+<meta property="og:image:height" content="1365">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preload" href="assets/c70f9868c834.webp" as="image">
+<link rel="preload" href="khaled.webp" as="image">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Person","name":"Khaled Waleed Ba Tais","url":"https://khh4lid.github.io/portfolio/","jobTitle":"Research Assistant","affiliation":{"@type":"CollegeOrUniversity","name":"Taylor’s University"},"sameAs":["https://github.com/khh4lid","https://www.linkedin.com/in/khaled-ba-tais-43b9153b2/","https://orcid.org/0009-0009-4565-6840"],"knowsAbout":["Computer vision","Edge AI","Robotics","Embedded systems"]}
 </script>
@@ -1122,8 +1122,8 @@
   .glance .hn-stat:last-child{grid-column:auto}
   @media(min-width:1101px){.glance .hn-stats{grid-template-columns:repeat(6,minmax(0,1fr))}}
   .shelf-row.six{grid-template-columns:repeat(6,minmax(0,1fr));gap:14px}
-  .nxt-proof .doc-area:after{content:"";position:absolute;inset:0;background:linear-gradient(130deg,rgba(0,0,0,.95),transparent 85%)}
-  .nxt-proof .doc-area img{object-position:50% 66%}
+  .nxt-proof .doc-area:after{content:"";position:absolute;inset:0;background:none}
+  .nxt-proof .doc-area img{object-position:50% 50%;object-fit:contain;background:#171720}
   .nxt-proof .award-name{position:absolute;z-index:2;top:19%;left:14%;text-align:left;line-height:1;font-size:clamp(20px,2.1vw,27px);font-weight:800;color:white}
   .award-name span{display:block;font:600 13px/1.6 var(--mono);color:#ffa35f}
   /* U-Lift photo essay */
@@ -1314,8 +1314,36 @@
     .pcard .pc-tab .proj-actions{min-width:0}
     .pc-id{flex-shrink:0}
   }
+ 
+.hero .hero-bottom{justify-content:center;align-items:center}
+.hero .portrait{width:min(32vw,39svh,408px);aspect-ratio:1;border-radius:50%;padding:6px;background:linear-gradient(140deg,#ffa566,#fff2 47%,#fff1 58%,#fe8532);box-shadow:0 18px 62px #000a}
+.hero .portrait .portrait-cut{mask:none;-webkit-mask:none;border-radius:50%;object-fit:cover;filter:none}
+.hero .glow-aura{opacity:.22!important;animation:none}
+.hero .hero-name2{margin-top:clamp(16px,3svh,36px)}
+.hero .hero-actions{gap:10px}
+.hero .btn-ghost{border-radius:40px}
+.nxt-card .rphoto{display:block}
+#recognition .r-tag{left:17px;background:#090909aa;border-radius:6px;padding:5px 9px;top:14px}
+#recognition .r-badge{width:fit-content;border-radius:5px}
+#recognition .rs-actions{margin-top:15px}
+#recognition .rphoto img{transition:transform .45s}
+#recognition .rphoto:hover img{transform:scale(1.035)}
+.hn-stat .gl-logo.nxt-logo{width:72px;background:#161829;border:1px solid #ffffff26}
+.hn-stat .eip{margin:0}.eip{display:block;flex:none;width:58px;height:34px;border-radius:5px;background:url(pitch.webp) 23.8% 10.7%/695% auto no-repeat}
+#u-lift .lift-gallery{display:flex;flex-direction:column;gap:9px;height:100%;margin:0}
+#u-lift .lift-picture{flex:1;min-height:0;aspect-ratio:auto;background:radial-gradient(ellipse,#423327,#161616 76%)}
+#u-lift .lift-picture>img{object-fit:contain;position:absolute;inset:0}
+#u-lift .gallery-picks{grid-template-columns:repeat(4,minmax(0,1fr));margin:0;gap:6px}
+#u-lift .gallery-picks button{font-size:12px;gap:5px}
+#u-lift .shot-caption{font-size:13px;padding:40px 12px 10px}
+#u-lift .pc-info{max-width:46%}
+.mw-grid:has(>article:only-child){grid-template-columns:1fr}
+@media(min-width:961px){#w-dust{display:grid;grid-template-columns:1fr 1fr;align-items:center}#w-dust .mw-media{height:100%;min-height:240px}}
+@media(max-width:960px){#u-lift .pc-info{max-width:none}#u-lift .lift-picture{flex:auto;height:min(90vw,450px)}#u-lift .lift-gallery{height:auto}#u-lift .gallery-picks button{flex-direction:column;min-width:0;padding:5px}#u-lift .gallery-picks img{width:100%;height:45px}.hero .portrait{width:min(60vw,35svh,340px)}}
+@media(max-width:580px){.hero .hero-actions a{font-size:11px;letter-spacing:.03em;padding:11px 13px;gap:5px;min-height:42px}.hero .hero-actions{gap:6px}.hero .hero-bottom{padding-inline:9px}.hero .portrait{width:min(69vw,36svh)}}
 </style>
-<noscript><style>.fade{opacity:1;transform:none}.marquee,.toggle-nav,.gallery-picks,.world-picks{display:none!important}nav .links{display:flex;flex-wrap:wrap}.hero nav{flex-wrap:wrap}</style></noscript>
+<noscript><style>.fade{opacity:1;transform:none}.marquee,.toggle-nav,.gallery-picks,.world-picks{display:none!important}nav .links{display:flex;flex-wrap:wrap}.hero nav{flex-wrap:wrap} 
+</style></noscript>
 </head>
 <body>
 <div class="sprog" aria-hidden="true"><i></i></div>
@@ -1327,9 +1355,9 @@
       <a class="logo" href="#home" aria-label="Khaled Waleed Ba Tais, home">KWB<b>.</b></a>
       <button type="button" aria-expanded="false" aria-controls="site-links" class="toggle-nav"><i aria-hidden="true"></i><span>Menu</span></button>
       <div class="links" id="site-links">
-        <a href="#u-lift">Latest</a>
+        
         <a href="#about">About</a>
-        <a href="#work">Projects</a>
+        <a href="#recognition">Highlights</a><a href="#work">Projects</a>
         <a href="#bina">BINA</a>
         <a href="#research">Research</a>
         <a href="#honors">Awards</a>
@@ -1344,69 +1372,21 @@
       <div class="hero-stack">
         <div class="portrait" id="magnet">
           <div class="glow-aura"></div>
-          <img class="portrait-cut" src="assets/c70f9868c834.webp" width="860" height="790" fetchpriority="high" alt="Khaled Waleed Ba Tais">
+          <img class="portrait-cut" src="khaled.webp" width="591" height="591" fetchpriority="high" alt="Khaled Waleed Ba Tais">
         </div>
         <h1 id="my-name" class="hero-name2 grad-text">Khaled Waleed <span class="surname">Ba Tais<span class="ap">.</span></span></h1>
         <p class="hero-focus">Computer Vision <i aria-hidden="true"></i> Edge AI <i aria-hidden="true"></i> Robotics</p>
       </div>
     </div>
     <div class="hero-bottom">
-      <div class="hero-left">
-        <span class="avail"><i aria-hidden="true"></i>Open to a six-month internship from April 2027</span>
-        <a class="news" href="#u-lift"><b>New</b><span>U-Lift · 3rd Runner-Up at AI NXT 2026</span><em aria-hidden="true">→</em></a>
-      </div>
-      <div class="hero-actions">
+      <div class="hero-actions"><a class="btn-ghost" href="https://github.com/khh4lid" target="_blank" rel="noopener">GitHub ↗</a>
         <a class="btn-ghost" href="https://www.linkedin.com/in/khaled-ba-tais-43b9153b2/" rel="noopener" target="_blank">LinkedIn <span aria-hidden="true">↗</span></a>
         <a class="btn-contact" href="#work">View projects <span aria-hidden="true">↓</span></a>
       </div>
     </div>
   </section>
 
-  <!-- December 2026 · field testing -->
-  <section class="lift-section" id="u-lift" aria-labelledby="lift-title">
-    <div class="lift-top">
-      <span class="r-eyebrow">Latest project</span>
-      <span class="lift-date">Malaysia &nbsp;/&nbsp; December 2026</span>
-    </div>
-    <article class="lift-story">
-      <div class="lift-copy">
-        <a href="https://krackeddevs.com/ainxt" target="_blank" rel="noopener" class="lift-medal">
-          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M7 3h10v6a5 5 0 0 1-10 0ZM7 5H3v2a5 5 0 0 0 5 5m9-7h4v2a5 5 0 0 1-5 5m-4 2v4m-4 3h8m-6-3h4v3h-4z"/></svg>
-          AI NXT 2026 &nbsp;·&nbsp; 3rd Runner-Up <span aria-hidden="true">↗</span>
-        </a>
-        <h2 id="lift-title">U-Lift<span>.</span></h2>
-        <h3>What happens when a lift loses signal?</h3>
-        <p>Our four-person team built a prototype that helps technicians spot changes in how a lift moves. I connected a Raspberry Pi 5 to a battery-powered touchscreen and tested it inside a working lift.</p>
-        <p>When the connection dropped, the device kept each ride in a local queue. I verified that the server received those records once the connection returned.</p>
-        <div class="lift-proof">
-          <div><b>34<span>/34</span></b><small>Simulation and kiosk checks passed</small></div>
-          <div><b>5<span>″</span></b><small>Battery-powered touchscreen</small></div>
-        </div>
-        <div class="lift-actions">
-          <a class="rs-btn primary" href="https://github.com/kinchung99/U-Lift" target="_blank" rel="noopener">View project <span aria-hidden="true">↗</span></a>
-          <button type="button" class="rs-btn" data-open="c-ainxt">Award details <span aria-hidden="true">+</span></button>
-        </div>
-      </div>
-      <figure class="lift-gallery" data-gallery aria-label="U-Lift prototype photos">
-        <div class="lift-picture" id="lift-view">
-          <img src="https://raw.githubusercontent.com/kinchung99/U-Lift/768caa833dbaad4530ef7cd7a7bc3ddbbac564eb/assets/pitch/photos/R03_kiosk_inside_lift_car.jpg" loading="lazy" decoding="async" width="1050" height="1400" alt="Battery-powered U-Lift display held next to the controls in a working lift">
-          <span class="shot-count" aria-hidden="true">01 / 03</span>
-          <p class="shot-caption" aria-live="polite">Testing the touchscreen inside the lift.</p>
-        </div>
-        <div class="gallery-picks" role="group" aria-label="Select a prototype photo">
-          <button type="button" aria-pressed="true" aria-controls="lift-view" data-caption="Testing the touchscreen inside the lift." data-alt="Battery-powered U-Lift display held next to the controls in a working lift"><img src="https://raw.githubusercontent.com/kinchung99/U-Lift/768caa833dbaad4530ef7cd7a7bc3ddbbac564eb/assets/pitch/photos/R03_kiosk_inside_lift_car.jpg" loading="lazy" alt="">Field test</button>
-          <button type="button" aria-pressed="false" aria-controls="lift-view" data-caption="The Raspberry Pi 5 behind the five-inch display." data-alt="Raspberry Pi 5 connected to the screen by a ribbon cable"><img src="https://raw.githubusercontent.com/kinchung99/U-Lift/768caa833dbaad4530ef7cd7a7bc3ddbbac564eb/assets/pitch/photos/R02_pi5_and_screen_back_with_power_bank.jpg" loading="lazy" alt="">Hardware</button>
-          <button type="button" aria-pressed="false" aria-controls="lift-view" data-caption="The kiosk runs from a power bank without a laptop." data-alt="The working U-Lift kiosk and its portable power bank"><img src="https://raw.githubusercontent.com/kinchung99/U-Lift/768caa833dbaad4530ef7cd7a7bc3ddbbac564eb/assets/pitch/photos/R01_kiosk_on_power_bank_front.jpg" loading="lazy" alt="">Kiosk</button>
-        </div>
-      </figure>
-    </article>
-    <div class="lift-more">
-      <span>Current research</span>
-      <a href="#w-talkbim">TalkBIM <i aria-hidden="true">↘</i></a>
-      <a href="#r-drone">Drone navigation <i aria-hidden="true">↘</i></a>
-      <a href="#r-dragon">DragonFruit-MY <i aria-hidden="true">↘</i></a>
-    </div>
-  </section>
+  
 
   <!-- ================= MARQUEE ================= -->
   <section class="marquee" id="marquee">
@@ -1445,7 +1425,7 @@
     <div class="gl-inner">
       <div class="gl-label fade" data-d="0">At a glance</div>
       <div class="hn-stats">
-        <button type="button" class="hn-stat fade" data-open="c-ainxt" aria-label="AI NXT 2026, U-Lift, third runner-up. View result"><span class="gl-logo nxt-logo" aria-hidden="true">NXT</span><b>3<em>rd</em></b><span>Runner-Up at AI NXT 2026</span><i>U-Lift, Malaysia</i></button>
+        <button type="button" class="hn-stat fade" data-open="c-ainxt" aria-label="AI NXT 2026, U-Lift, third runner-up. View result"><span class="gl-logo nxt-logo" title="EIP powered by U Mobile" aria-hidden="true"><i class="eip"></i></span><b>3<em>rd</em></b><span>Runner-Up at AI NXT 2026</span><i>U-Lift, Malaysia</i></button>
         <button type="button" class="hn-stat fade" data-d="0" data-open="c-darb" title="Show the certificate" aria-label="Show proof: Darb 2026 certificate"><span class="gl-logo"><img src="data:image/webp;base64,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" alt="" loading="lazy" decoding="async"></span><b><span class="ct" data-count="1">1</span><em>st</em></b><span>Darb 2026, Digital Education track</span><i>SignBridge, Malaysia</i></button>
         <button type="button" class="hn-stat fade" data-d="0.06" data-open="c-gsr" title="Show the certificate" aria-label="Show proof: GSR Hackathon certificate"><span class="gl-logo"><img src="data:image/webp;base64,UklGRmAEAABXRUJQVlA4IFQEAADwGACdASpgAGAAPiUOhUIhhuM7ZgYAkSgDS4FrPDKfrP+g+/fKsme7PeWbto7hBXfXs7zEWj/59doiQ4wmgpHey+8ddHX5Vavw4X05jFSlq74fpItENMtxtukFwyyFJcbUri5LDYM0l5BFmy/1vASLYwDZQufV1XFkwZxTGN48zgbZxpMTRSsJEZoPp+tDHE+VWUZ/cG4iQ8QJvuSAhcTAJoqK9dyFXi2dPRn5Tuiia7CulSGAXj9iuuEy6YLCZQ3RmU0iJdhoE6YP7qXvdAAAAP7/fJWN9i+1e4pr9Fa1q/IC+M5FMx400RT4qN8fr/d/8f9pQeT+uXkZB+z5Klk29cb5WQXfA+pRdilpdQncff4P5V/dZQqb4z33r+t/5jK0Nh0Zdte31lP6MkR3ApZk0y67166W6UR0do4avvOn/5JkNl3orfoP/otdTeyIvWCRfdHM9a/2KsOXvnR+4of6Bxq31b/V504ER2f7JuNvjMfNBntVDXzSaIQpeHvCgYRTpq4g2Y5RI94+Mhat9JifQstorp3cX0fc04KdFHETjepU52ocdtGcz0rNsn6+v1Kv8hSfKFw/3Q6qwYL6LNJJv1yAf7d8VV69Ao8O8jju84bQp6LiHxLYG1fn8PMnPXt8P0lSjHrmeZBSyQUa+6xti72EJMQaf9uCvVFDz5BEhjpp1X4ENU1kUBbteZwN1MyZKAVms2QLaCaB8mr1x/30KT6O62dUHnDluU6+XaeRyZA30WoUSIw1/By7Vf2x65zxfEr2h+8to6sepOoMjvu4rjEofpx/u+q4EV+5C8N9fB/EUAUgtPpR0AxhI8VdnpLbl9zd9ukcnnmFn6ChQUzHAsSbAXRZLVvGdyCe/tnRY2FZQyTYrTH2rq9Zfgzq4ciCeyzh8rM/Z6GspC/1cCnZrZppArtfzPhcJ6xfOihBP02RYQ3KqzGnffd2Bau0kDwHDaiYNfEPdfKK9CZK5yAHnYc+qX1SnyxiBq3F9IjvwHbiXQojC7xtt7M37Ilpbn44BP7Ov9Ml1zjfqP1t8Z4lN2beBNb8UGP5IwnFColjmcdDZ/VWViPihE6RSkM3JxdpNbevfpAx2Le2msJsvH83Dn5HARuOWboVDKyWNstu/qBR/yq09m9Ro7bzxYcTWCLaZFWyko+3GfdQW+AsUIrmnFD2earUVyfvlDikVvEYFBVh3ESfzwzWtKCV38/tadHdhczzbz8oClHAknvdrgWbX9HrzMVlro+ERrnX7LfyPsowgoWwaD8bGfd98eAik6FtbK6IGo4msQzSDC2uhHH+bBRSsIH50XBxlC+rH4CLDaqf1e2ltS2aYAgYFtJTN+ZL80IrQIQiFCSYZjk2j7fBnqvmewBhbYUT/zOtjKVuQhWhB8h3bdh0/L1eNLNpq1NtuOAKLyEnFSKJdUufsEHLnl/yrZ3Rl6czTvB5ZzGquFqan0gt9Trw6YwXg76jeAfr6AAA" alt="" loading="lazy" decoding="async"></span><b>Top&nbsp;<span class="ct" data-count="25">25</span></b><span>of 225+ teams at GSR Hackathon</span><i>KFUPM, Saudi Arabia</i></button>
         <button type="button" class="hn-stat fade" data-d="0.12" data-open="c-asian" title="Show the certificate" aria-label="Show proof: Asian Hackathon for Green Future certificate"><span class="gl-logo"><img src="data:image/webp;base64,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" alt="" loading="lazy" decoding="async"></span><b>Top&nbsp;<span class="ct" data-count="33">33</span></b><span>of 439 teams from 22 countries</span><i>Asian Hackathon 2026</i></button>
@@ -1460,9 +1440,9 @@
     <div class="recog-head fade" data-d="0">
       <div class="r-eyebrow">Recognition</div>
       <h2>Out in the real world.</h2>
-      <p class="r-sub">Where the work met the real world.</p>
+      <p class="r-sub">From testing prototypes to presenting them to judges and industry partners.</p>
     </div>
-    <div class="recog-grid four">
+    <div class="recog-grid four"><article class="fade nxt-card" data-d="0"><a class="rphoto" href="award.webp" target="_blank" rel="noopener"><img src="award.webp" alt="U-Lift team at the AI NXT awards ceremony" loading="lazy"><span class="r-tag">AI NXT 2026</span><span class="r-badge">3rd Runner-Up</span></a><div class="rcap"><div class="r-cat">U Mobile EIP · Malaysia</div><h3>U-Lift at AI NXT 2026</h3><p>Our team won RM2,000 and 10,000 Tencent AI credits for a prototype that monitors lift rides.</p><div class="rs-actions"><a class="rs-btn" href="https://krackeddevs.com/ainxt" target="_blank" rel="noopener">Results ↗</a><a class="rs-btn" href="https://www.linkedin.com/feed/update/urn:li:activity:7537107689999548416/" target="_blank" rel="noopener">LinkedIn ↗</a></div></div></article><article class="fade nxt-card" data-d="0"><a class="rphoto" href="pitch.webp" target="_blank" rel="noopener"><img src="pitch.webp" alt="Khaled demonstrating the Raspberry Pi prototype to judges" loading="lazy"><span class="r-tag">AI NXT 2026</span><span class="r-badge">Live pitch</span></a><div class="rcap"><div class="r-cat">Hardware demonstration</div><h3>Presenting U-Lift to the judges</h3><p>I showed how our battery-powered device records each ride and sends saved data when the connection returns.</p><div class="rs-actions"><a class="rs-btn" href="https://youtu.be/PkQBbH8FWgw" target="_blank" rel="noopener">Watch the 2-min video ↗</a><a class="rs-btn" href="#u-lift">Project ↓</a></div></div></article>
       <div class="fade" data-d="0">
         <div class="rphoto">
           <img src="assets/ab3071cf1d0b.jpg" alt="Darb 2026 hackathon win" id="img-darbwin" loading="lazy" decoding="async">
@@ -1897,7 +1877,24 @@
             </div>
           </div>
           <div id="p-bina" data-mode="none" data-eye="Capstone project, 2026" data-title="BINA" hidden><template class="dt"><p class="lead">Our capstone: a two-way bridge between Arabic Sign Language and speech, for short everyday conversations without an interpreter.</p><ul class="pts"><li>The Flutter app uses a Bluetooth link to relay watch audio and return signs. The app can reconnect after a dropped link.</li><li>Cloudflare Workers API with D1 and R2, tested end to end on a local Worker</li><li>The ESP32-S3 smartwatch plays signs at 15 fps on real hardware</li><li>Saudi and Malaysian avatars from my avatar work with the TALKBIM team</li></ul><table class="facts"><tbody><tr><th>Tests</th><td>365 prototype tests passed</td></tr><tr><th>Catalogue</th><td>21 shared meanings in the demo catalogue</td></tr><tr><th>Flow 1</th><td>6 signs to an Arabic or English voice</td></tr><tr><th>Flow 2</th><td>79 phrases mapped to 19 meanings, 15 with an avatar sign</td></tr><tr><th>Backend</th><td>Cloudflare Workers with D1 and R2, 69 of 69 Worker tests</td></tr><tr><th>Avatars</th><td>15 signs, 98.2% frame match with the original signer, 14 of 15 on the same frame</td></tr><tr><th>Watch</th><td>Waveshare ESP32-S3, 2.06 inch AMOLED, 320×400 at 15 fps, zero late frames</td></tr><tr><th>Status</th><td>The public demo simulates sign recognition and speech interpretation. Watch playback was tested separately on the device.</td></tr></tbody></table><figure><img src="assets/2a6c1bbda37a.webp" alt="Original Saudi Sign Language Dictionary video next to the BINA avatar with tracking points" loading="lazy"><figcaption>Left: original video, Saudi Sign Language Dictionary. Right: the BINA avatar, tracked.</figcaption></figure><div class="links"><a class="rs-btn primary" href="https://binna-ai.github.io/bina-demo/" target="_blank" rel="noopener">Open live prototype &#8599;</a><a class="rs-btn" href="https://khh4lid.github.io/BINA/" target="_blank" rel="noopener">Avatar demo &#8599;</a><a class="rs-btn" href="https://github.com/BINNA-AI/bina-demo" target="_blank" rel="noopener">Prototype code &#8599;</a></div><p class="note">The 98.2% compares the avatar with the original videos. It is not a recognition accuracy.</p></template></div>
-        </article>
+        </article><article class="pcard" data-i="4" id="u-lift">
+<div class="pc-tab"><span class="pc-num grad-text">05</span><span class="eip" role="img" aria-label="EIP powered by U Mobile"></span><div class="pc-id"><span class="pc-name" id="lift-title">U-Lift</span><span class="pc-cat">Lift monitoring</span></div>
+<div class="proj-actions"><a class="btn-act primary" href="https://kinchung99.github.io/U-Lift/" target="_blank" rel="noopener">Live demo ↗</a><a class="btn-act" href="https://youtu.be/PkQBbH8FWgw" target="_blank" rel="noopener">2-min film ↗</a><a class="btn-act" href="https://github.com/kinchung99/U-Lift" target="_blank" rel="noopener"><span class="lchip"><img src="assets/7041d98a9f31.png" alt=""></span>Source code ↗</a></div></div>
+<div class="pc-body"><div class="pc-info" id="w-ulift"><div class="pc-wins"><button class="pc-win" data-open="c-ainxt">AI NXT 2026 · 3rd Runner-Up <span class="pw-p">+</span></button></div>
+<p class="pc-desc">What happens when a lift loses signal? Our Raspberry Pi kiosk stores each ride locally and syncs it when the connection returns.</p>
+<div class="pc-metrics"><div><b>34/34</b><span>simulation and kiosk checks</span></div><div><b>5″</b><span>touchscreen</span></div></div>
+<div class="proj-keys"><div class="pk-eyebrow">My contribution</div><div class="pk-grid"><div class="kp"><i>✓</i><span>Integrated the Raspberry Pi 5, battery and display</span></div><div class="kp"><i>✓</i><span>Tested the unit inside a working lift</span></div><div class="kp"><i>✓</i><span>Verified offline replay and fixed the ride history chart</span></div></div></div></div><div class="pc-media"><figure class="lift-gallery" data-gallery aria-label="U-Lift prototype photos">
+        <div class="lift-picture" id="lift-view">
+          <img src="https://raw.githubusercontent.com/kinchung99/U-Lift/768caa833dbaad4530ef7cd7a7bc3ddbbac564eb/assets/pitch/photos/R03_kiosk_inside_lift_car.jpg" loading="lazy" decoding="async" width="1050" height="1400" alt="Battery-powered U-Lift display held next to the controls in a working lift">
+          <span class="shot-count" aria-hidden="true">01 / 04</span>
+          <p class="shot-caption" aria-live="polite">Testing the touchscreen inside the lift.</p>
+        </div>
+        <div class="gallery-picks" role="group" aria-label="Select a prototype photo">
+          <button type="button" aria-pressed="true" aria-controls="lift-view" data-caption="Testing the touchscreen inside the lift." data-alt="Battery-powered U-Lift display held next to the controls in a working lift"><img src="https://raw.githubusercontent.com/kinchung99/U-Lift/768caa833dbaad4530ef7cd7a7bc3ddbbac564eb/assets/pitch/photos/R03_kiosk_inside_lift_car.jpg" loading="lazy" alt="">Field test</button>
+          <button type="button" aria-pressed="false" aria-controls="lift-view" data-caption="The Raspberry Pi 5 behind the five-inch display." data-alt="Raspberry Pi 5 connected to the screen by a ribbon cable"><img src="https://raw.githubusercontent.com/kinchung99/U-Lift/768caa833dbaad4530ef7cd7a7bc3ddbbac564eb/assets/pitch/photos/R02_pi5_and_screen_back_with_power_bank.jpg" loading="lazy" alt="">Hardware</button>
+          <button type="button" aria-pressed="false" aria-controls="lift-view" data-caption="The kiosk runs from a power bank without a laptop." data-alt="The working U-Lift kiosk and its portable power bank"><img src="https://raw.githubusercontent.com/kinchung99/U-Lift/768caa833dbaad4530ef7cd7a7bc3ddbbac564eb/assets/pitch/photos/R01_kiosk_on_power_bank_front.jpg" loading="lazy" alt="">Kiosk</button><button type="button" aria-pressed="false" aria-controls="lift-view" data-caption="Testing ride logging at the lift landing." data-alt="U-Lift kiosk on a tripod beside a lift"><img loading="lazy" src="kiosk.jpg" alt="">Setup</button>
+        </div>
+      </figure></div></div></article>
       </div>
       <div class="more-work">
         <div class="mw-head fade" data-d="0"><h3>More work</h3></div>
@@ -1913,15 +1910,7 @@
             </div>
             <template class="dt"><ul class="pts"><li>Stage one: YOLOv11n finds every solar panel in the photo</li><li>Stage two: ResNet50 grades each panel as clean, dusty, bird drop, physical damage or electrical damage</li><li>My part: the integration, from detection to crop, preprocessing, classification and an annotated verdict</li></ul><table class="facts"><tbody><tr><th>Detector</th><td>YOLOv11n, mAP@50 0.806, precision 0.861, compared with YOLOv5n and YOLOv8n</td></tr><tr><th>Classifier</th><td>ResNet50, accuracy 87.8%, macro F1 0.867</td></tr><tr><th>Also tested</th><td>Custom CNN, EfficientNet-B0, MobileNetV3-Small</td></tr><tr><th>Team</th><td>Built with teammates who trained the two models</td></tr></tbody></table><div class="links"><a class="rs-btn" href="https://github.com/khh4lid/DustVision-KSA" target="_blank" rel="noopener">Repository &#8599;</a></div></template>
           </article>
-          <article class="mw-card fade" data-d="0.08" id="w-ulift">
-            <div class="mw-media lift-dash"><img src="https://raw.githubusercontent.com/kinchung99/U-Lift/768caa833dbaad4530ef7cd7a7bc3ddbbac564eb/assets/screens/kiosk-800x480.png" alt="U-Lift kiosk showing a lift’s condition graph using simulated ride data" loading="lazy"><span class="pm-tag">SIMULATED DATA</span></div>
-            <div class="mw-body">
-              <div class="mw-kind">Embedded systems &nbsp;·&nbsp; AI NXT 2026</div>
-              <h4>U-Lift</h4>
-              <p>A technician selects a lift to see its ride history. I fixed a touchscreen issue that left the previous lift’s chart on screen when the selection changed.</p>
-              <div class="mw-actions"><a class="rs-btn" href="#u-lift">Field test ↑</a><a class="rs-btn" href="https://kinchung99.github.io/U-Lift/" target="_blank" rel="noopener">Interactive demo ↗</a></div>
-            </div>
-          </article>
+          
         </div>
       </div>
   </section>
@@ -1944,12 +1933,12 @@
         <div class="rs-body">
           <div class="r-cat">Research Assistant &nbsp;·&nbsp; Oct 2026 – Present</div>
           <h3>TalkBIM</h3>
-          <p class="rs-one">At Taylor’s University, I prepare avatar clips for Malaysian Sign Language (BIM). I match the framing and trim each clip so the avatar can move from one sign to the next without a sudden jump.</p>
-          <div class="rs-actions"><button type="button" class="rs-btn primary" data-open="w-talkbim">My contribution <span aria-hidden="true">+</span></button><span class="project-state">Research prototype</span></div>
+          <p class="rs-one">I developed a Flutter app for Malaysian Sign Language at Taylor’s University. It uses YOLO and keypoint tracking to process signs, and retrieves avatar clips for supported words in speech or text.</p><div class="rs-nums"><span><b>33</b> signs</span><span><b>15 fps</b> on ESP32-S3</span></div>
+          <div class="rs-actions"><button type="button" class="rs-btn primary" data-open="w-talkbim">My contribution <span aria-hidden="true">+</span></button><a class="rs-btn" href="motion.jpg" target="_blank" rel="noopener">Motion tracking ↗</a></div>
         </div>
         <template class="dt">
-          <p class="lead">When two signs play back to back, a small change in posture can make the avatar appear to jump.</p>
-          <ul class="pts"><li>I adapted the team’s sign recordings to a consistent character and camera framing.</li><li>I trimmed the start and end of each motion and added a resting animation between signs.</li><li>The prototype plays a sequence of recorded signs for supported words. The clips still need linguistic review.</li></ul>
+          <p class="lead"><img src="motion.jpg" style="width:100%;border-radius:12px;margin-bottom:18px" alt="Keypoint tracking on the original recording and the TalkBIM avatar">I integrated Flutter with Cloudflare Workers. The vision workflow reached 96% accuracy in simulation. On an ESP32-S3 watch, I implemented clip playback at 15 fps.</p><p>When two signs play back to back, a small change in posture can make the avatar appear to jump.</p>
+          <ul class="pts"><li>I helped prepare 33 distinct signs from 59 processed clips and matched the character and camera framing.</li><li>I trimmed the start and end of each motion and added a resting animation between signs.</li><li>The prototype plays a sequence of recorded signs for supported words. The clips still need linguistic review.</li></ul>
           <table class="facts"><tbody><tr><th>Role</th><td>Part-time research assistant, Taylor’s University</td></tr><tr><th>Project</th><td>Malaysian Sign Language avatar and playback</td></tr><tr><th>Team</th><td>The TalkBIM team provided the original app, research and sign recordings.</td></tr></tbody></table>
         </template>
       </article>
@@ -2021,12 +2010,12 @@
       <div class="shelf-row six">
       <article class="hn-cert fade" id="c-ainxt" data-mode="photo" data-eye="AI NXT Enterprise AI Hackathon · December 2026" data-title="U-Lift · 3rd Runner-Up">
         <button type="button" class="hn-doc photo nxt-proof" data-open="c-ainxt" aria-label="View U-Lift’s AI NXT result">
-          <span class="doc-area"><img src="https://raw.githubusercontent.com/kinchung99/U-Lift/768caa833dbaad4530ef7cd7a7bc3ddbbac564eb/assets/pitch/photos/R03_kiosk_inside_lift_car.jpg" loading="lazy" alt="Team 16’s U-Lift kiosk during the lift test"></span><span class="award-name">AI NXT<span>2026</span></span><span class="zoom" aria-hidden="true">+</span>
+          <span class="doc-area"><img src="award.webp" loading="lazy" alt="U-Lift team receiving the AI NXT award"></span><span class="zoom" aria-hidden="true">+</span>
         </button>
         <div class="hn-cap"><h3>AI NXT, 3rd Runner-Up</h3><span class="when">Dec 2026</span></div>
-        <template class="dt"><p class="lead">Our team placed fourth at the AI NXT Enterprise AI Hackathon in Malaysia with U-Lift, a lift monitoring prototype.</p>
+        <template class="dt"><p class="lead">Our U-Lift team earned 3rd Runner-Up at the AI NXT Enterprise AI Hackathon in Malaysia.</p>
           <table class="facts"><tbody><tr><th>Team</th><td>Team 16, U-Lift</td></tr><tr><th>Event</th><td>U Mobile EIP, KrackedDevs and Tencent Cloud</td></tr><tr><th>My role</th><td>Raspberry Pi integration, touchscreen testing and offline data replay</td></tr><tr><th>Recognition</th><td>3rd Runner-Up and the EIP Launchpad Award for the ten finalist teams</td></tr></tbody></table>
-          <div class="links"><a class="rs-btn primary" href="https://krackeddevs.com/ainxt" target="_blank" rel="noopener">Official results ↗</a><a class="rs-btn" href="https://github.com/kinchung99/U-Lift" target="_blank" rel="noopener">Project ↗</a></div>
+          <div class="links"><a class="rs-btn primary" href="https://krackeddevs.com/ainxt" target="_blank" rel="noopener">Official results ↗</a><a class="rs-btn" href="https://github.com/kinchung99/U-Lift" target="_blank" rel="noopener">Project ↗</a><a class="rs-btn" href="https://www.linkedin.com/feed/update/urn:li:activity:7537107689999548416/" target="_blank" rel="noopener">LinkedIn ↗</a></div>
         </template>
       </article>
       <article class="hn-cert fade" id="c-darb" data-mode="doc" data-eye="Competition, May 2026" data-title="Darb 2026, 1st place">
