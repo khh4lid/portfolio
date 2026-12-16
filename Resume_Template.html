@@ -198,10 +198,10 @@ function content(){
   for(let id of draft.selected){const p=P.projects[id];put('item',bold(p.title,p.url),', '+p.description+'    '+p.date);put('bullet',clean(draft.text[id]??p.body))}
  }
  put('section','AWARDS & RESEARCH');
- put('row',bold('AI NXT 2026',P.links.nxt),'   3rd Runner-Up with U-Lift, Enterprise AI Hackathon, Malaysia.');
+ put('row',bold('AI NXT 2026',P.links.nxt),'   3rd Runner-Up with U-Lift, Malaysia. Selected for EIP Launchpad.');
  put('row',bold('Darb Hackathon 2026'),'   1st Place in Digital Education with SignBridge, Malaysia.');
  put('row',bold('ClimaShield'),'   Finalist at KFUPM’s GSR Hackathon (top 25 of 225+ teams) and the Asian Hackathon for Green Future (top 33 of 439 teams).');
- if(!draft.selected.includes('fruit'))put('row',bold('DragonFruit-MY',P.links.paper),'   First author of an SSRN preprint on disease and ripeness assessment for 727 fruits.');
+ if(!draft.selected.includes('fruit'))put('row',bold('DragonFruit-MY',P.links.paper),'   First author of an SSRN preprint on disease and ripeness assessment using 750 images of 727 fruits.');
  put('row',bold('Languages'),'   Arabic (native), English (professional working proficiency).');
  return lines;
 }
@@ -214,6 +214,7 @@ function resize(){
  const scale=Math.min(1,wrap.parentNode.clientWidth/panel.offsetWidth);
  wrap.style.width=panel.offsetWidth*scale+'px';wrap.style.height=panel.offsetHeight*scale+'px';panel.style.transform='scale('+scale+')';
  const overflow=panel.scrollHeight>1124;
+ for(const key of ['print','saveDoc']){$(key).disabled=overflow;$(key).style.opacity=overflow?'.45':'1';$(key).title=overflow?'اختصر النص ليتسع في صفحة واحدة':''}
  $('info').textContent=overflow?'النص يتجاوز صفحة A4. اختصره قبل التصدير.':'صفحة واحدة  ·  A4';
  $('info').className=overflow?'warn':''
 }
