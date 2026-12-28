@@ -114,3 +114,5 @@ export function buildWatch(screenTex) {
   }
   return P;
 }
+
+export { slab, ring, face, box, mesh, std, phys, band, many, plate, rr, FONT };

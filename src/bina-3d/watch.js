@@ -106,7 +106,7 @@ export default function mount(root, { onReady, still = matchMedia('(prefers-redu
   }
   const go = d => pick(ORDER[(ORDER.indexOf(sel) + d + ORDER.length) % ORDER.length]);
   toggle.addEventListener('click', () => { seen = true; setOpen(!open); }); chips.forEach(c => c.addEventListener('click', () => { seen = true; pick(c.dataset.p); })); labels.forEach(l => { l.el.addEventListener('click', () => pick(l.id)); l.el.addEventListener('pointerenter', () => hover(l.id)); l.el.addEventListener('pointerleave', () => hover(null)); });
-  $('.wx-prev').addEventListener('click', () => go(-1)); $('.wx-next').addEventListener('click', () => go(1)); $('.wx-all').addEventListener('click', () => pick(null)); root.addEventListener('keydown', e => { if (e.key === 'Escape' && sel) { pick(null); e.stopPropagation(); } });
+  $('.wx-prev').addEventListener('click', () => go(-1)); $('.wx-next').addEventListener('click', () => go(1)); $('.wx-all').addEventListener('click', () => pick(null)); document.addEventListener('keydown', e => { if (e.key === 'Escape' && sel && vis && !document.querySelector('.sheet.open')) pick(null); });
   const hover = id => { if (id === hov) return; hov = id; labels.forEach(l => { l.el.classList.toggle('hot', l.id === id); l.g.classList.toggle('hot', l.id === id); }); canvas.style.cursor = id ? 'pointer' : ''; };
 
   /* ---- pointer: turn it, or press a part ---- */
