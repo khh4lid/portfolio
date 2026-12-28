@@ -2154,14 +2154,15 @@
             <div class="pc-info">
               <div class="pc-wins"><button type="button" class="pc-win" data-open="p-bina" aria-label="Show proof: Capstone project, Taylor&#x27;s"><span class="lchip"><img src="data:image/webp;base64,UklGRlADAABXRUJQVlA4IEQDAADwEQCdASpgAGAAPiUOhkIhhnMvSQYAkSjLAAyxz0ROORH43fLv0k7auwTbK26v20D+npV5Udeyac8kzlnUdkerAl0f4xlq6I3L3oejujNDhJToiw0hz4pUpuBKpLTzX3jxhPY5H2gvk5Ktv2KU0a3njR60Yzo2VWqUb5gBNHy3hT24DRTBPnpbxLF5uX+Ppa/yQF/Bp0hRAAD+//+lDKV2QdwnBnX+qJ8rVNc5/i+fy9P50HhKpPvL62znsT2DtVXt0mrXK8nykcJDWUF1UOktNwuTEX7qQX/BvnfY1ZVOpGP4wXKLUSJtE8nJFhml5gaatX3XRahiRegNo9+849+JjYrsH92aKPdq3rbvmyAcUJOirYDRZPIOn4VxBqDCVbEOo0PWbLTDrPPK6WmSbvdv2U44l6F4Mg2znl+P+RIXxa7WL5257kZRMFxZJs7eje1rb0nXmKWfVMMsdrd7J9KGTLeKE2iP0aHHIyOv85qKZo+fJ/a/7R/6/gGtqBR/zP0zB/IwgPxgp6aoLv3jd/mUPj2clB2e7NLvh+4lldVu7uy7sIkud4+F38W1Lsl1dFvfPozzcUHfu8TehnO8/+P+39RbcG/9aahUn70bQ/d//lxTy977Rt9E/5mZInbfkYZp2RfdL8Qh7njRt7IilsNjjXjgPOsZzrCk9zf/hmWodF2QlWIJB1BwWD/nJdho/WXkIfw5/uFm0KZMK3/YT/jY/xoPLuPkafuQpqK/+iTKvH4UeajGDntGvMJboeolS5XTyY34+l6zkcZNUvHAJBSXMKsOtRUO3ZDVe5zlblORFVWfXgtUvy43I13DiG4qFQC2J14h2TdH62q8VvcOYr8rV0Cealms4qJi3FigV+P+RpsqA+j7AFVmm6dbBzpRGS206R+OMwFMMmAufCHVBRB5u6W0z+oxrfDdM//7xlWj9uX603owwnPgtD23y5EhJIkmVZBgNc7JlHPJxAjvm++pXvtqv1S6GoZBnfEwEQUY+/FBMn/+f+KbwjXGd98UyJoeT2YD+fQjrEXd01u5yld+5OcvibMP3bJVX4QLnJJPIwKciU6GIQrUS7Du3//1naH/8NWQIg7GxK4sGu+cWC/wAAAAAA==" alt="" width="19" height="19" loading="lazy" decoding="async"></span><span class="pw-t">Capstone project, Taylor&apos;s</span><span class="pw-p" aria-hidden="true">+</span></button></div>
               <p class="pc-desc">Arabic Sign Language and speech, both ways, on a phone, a smartwatch and the web.</p>
-              <div class="pc-metrics" aria-label="BINA results"><div><b><span class="ct" data-count="365">365</span></b><span>tests passed</span></div><div><b><span class="ct" data-count="98.2" data-dec="1">98.2</span>%</b><span>frame match</span></div><div><b><span class="ct" data-count="15">15</span>&nbsp;fps</b><span>on the ESP32 watch</span></div><div><b><span class="ct" data-count="21">21</span></b><span>shared meanings</span></div></div>
+              <div class="pc-metrics" aria-label="BINA results"><div><b><span class="ct" data-count="2057" data-sep="1">2,057</span></b><span>sign clips on the watch</span></div><div><b><span class="ct" data-count="90">90</span>/90</b><span>phrases, unseen signer</span></div><div><b><span class="ct" data-count="59">59</span>/60</b><span>everyday sentences</span></div><div><b><span class="ct" data-count="15">15</span>&nbsp;fps</b><span>on the ESP32 watch</span></div></div>
               <div class="proj-keys">
             <div class="pk-eyebrow">In plain words</div>
             <div class="pk-grid">
               <div class="kp"><i>&#10003;</i><span>A hearing person speaks, an avatar signs it</span></div>
+              <div class="kp"><i>&#10003;</i><span>A Deaf person signs, the phone says it</span></div>
               <div class="kp"><i>&#10003;</i><span>Signs play on an ESP32-S3 smartwatch</span></div>
               <div class="kp"><i>&#10003;</i><span>An admin dashboard runs the sign catalogue</span></div>
-              <div class="kp"><i>&#10003;</i><span>The demo simulates sign recognition</span></div>
+              <div class="kp"><i>&#10003;</i><span>The web demo simulates the recognition</span></div>
             </div>
           </div>
             </div>
@@ -3350,13 +3351,15 @@
   /* ---- v8: a menu link lands where it points, even when pictures on the way load and push the page down ---- */
   (function(){
     var run=0, calm=window.matchMedia('(prefers-reduced-motion: reduce)').matches; ['wheel','touchstart','keydown','pointerdown'].forEach(function(n){ window.addEventListener(n,function(){ run++; },{passive:true,capture:true}); });
-    document.addEventListener('click',function(e){
-      var a=e.target.closest&&e.target.closest('a[href^="#"]'), h=a&&a.getAttribute('href'), t=h&&h.length>1&&document.getElementById(h.slice(1)); if(!t) return;
+    function settle(t){
       var me=++run, last=null, tries=0;
       (function look(){ setTimeout(function(){ if(me!==run) return; var y=Math.round(window.scrollY); if(y!==last){ last=y; look(); return; }
         var gap=t.getBoundingClientRect().top-(parseFloat(getComputedStyle(t).scrollMarginTop)||0)-(parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop)||0), end=window.innerHeight+y>=document.documentElement.scrollHeight-3;
         if(Math.abs(gap)>24 && !(end&&gap>0) && tries++<3){ t.scrollIntoView({behavior:calm?'auto':'smooth',block:'start'}); last=null; look(); } },180); })();
-    });
+    }
+    document.addEventListener('click',function(e){ var a=e.target.closest&&e.target.closest('a[href^="#"]'), h=a&&a.getAttribute('href'), t=h&&h.length>1&&document.getElementById(h.slice(1)); if(t) settle(t); });
+    var to=location.hash.length>1&&document.getElementById(decodeURIComponent(location.hash.slice(1)));          // a shared link such as /portfolio/#bina
+    if(to){ if(document.readyState==='complete') settle(to); else window.addEventListener('load',function(){ settle(to); }); }
   })();
 
 </script>
